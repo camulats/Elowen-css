@@ -1,0 +1,338 @@
+/* FONTS - Import from Google Fonts */
+ 
+@import url('https://fonts.googleapis.com/css2?family=Manufacturing+Consent&display=swap');
+
+body {font-family: Manufacturing consent, normal;}
+ 
+.topbar {font-family: Manufacturing consent, normal;}
+ 
+.navbar {font-family: Manufacturing consent, normal;}
+
+/* BACKGROUNDS 
+The first one is for PC, the second is for mobile. You can also use an image in the second one
+via replacing #HEX with url('IMG LINK') center center fixed;
+BUT I recommend repeating patterns rather than full images. */
+ 
+body {
+	background: url('https://i.pinimg.com/736x/14/39/30/14393030116d9306dc5e238be0966a83.jpg') center center fixed;
+	position: relative;
+	background-repeat: no-repeat;
+	background-size: cover !important;
+	font-family: 'Manufacturing consent' , normal;
+	color: #97A68D
+}
+
+/* SCROLL BOXES */
+ 
+::-webkit-scrollbar {
+width: 7px;
+height: 7px; }
+::-webkit-scrollbar-track {
+background: #97A68D;}
+::-webkit-scrollbar-thumb {
+background: #2F4036; } 
+
+h1 {
+	color: #8ea36f;
+	font-size: 30px;
+	text-align: center;
+          font-family:'manufacturing consent' , normal;
+}
+h3 {
+color: #97A68D !important;
+font-size: 18px;}
+
+a:link,
+a:visited {
+color: #81A684 !important;
+background: none !important; }
+   
+a:hover {
+color: #5A745C !important; }
+
+.container.main {
+background: rgba(62, 89, 73, .9);
+    img:hover {
+  opacity: 0.8
+}
+border: none;
+box-shadow: none;
+border-radius: 5px; }
+.col-md-9 {
+background: none; } 
+
+.topbar {
+	background: #2F4036;
+	border: none;
+	border-top: none;
+	color: #81A684;
+}
+.navbar {
+	background: #2F4036;
+	border-bottom: none;
+	color: #81A684;
+	border-radius: 0px
+}
+.navbar li a {
+	color: #81A684 !important
+}
+.navbar li a:hover {
+background: #56735D !important;
+color: #81A684 !important; }
+
+.navbar-toggle {
+border: none !important;
+background: #HEX !important;
+}
+
+.navbar-collapse {
+box-shadow: none !important;
+border-top: none !important;
+}
+    /* Bookmark Bar - aka breadcrumb, this is where your link path is shown */
+    .breadcrumb {
+	background: #2F4036 !important;
+        border: none;
+	border-radius: 0px
+}
+.breadcrumb .active {
+	color: #81A684
+}
+.alert {
+background: #2E3730 !important;
+color: #81A684 !important;
+border: none !important;
+border-radius: 0px !important;
+text-align: center !important;  }
+.alert-warning {
+background: #2E3730 !important;
+color: #81A684 !important;}
+.alert-danger {
+background: #2E3730 !important;
+color: #81A684 !important;}
+.alert-success {
+background: #2E3730 !important;
+color: #81A684 !important;}
+
+div#commentBox {
+background: #2F4036 !important;
+border: none !important;
+border-radius: 0px !important;
+color: #HEX !important;}
+	
+.comment {     
+background: #HEX !important;
+border: none !important;
+border-bottom: none !important;
+border-radius: 0px !important;
+color: #HEX !important;
+text-align: center !important;}
+.text-muted { 
+color: #HEX !important; }
+
+.panel {
+background: #2F4036 !important;
+color: #81A684 !important;
+border: none !important;
+border-radius: 5px !important;
+box-shadow: none !important;  }
+
+.progress-bar {
+background: #56735D !important; 
+border-radius: 0px !important; }
+
+/* ENERGY */ .progress-bar-warning { 
+background: #56735D !important;
+color: #81A684 !important;}
+/* HUNGER */ .progress-bar-danger { 
+background: #56735D !important;
+color: #81A684 !important;}
+/* EXP + ACHIEVEMENTS */ .progress-bar-success { 
+background: #56735D !important;
+color: #81A684 !important;}
+
+.progress div {
+color: #81A684 !important; }
+.progress {
+background:  #3C5041;
+color: #HEX !important;
+border-radius: 0px !important;  }
+
+button#label_currentChannel {
+border: none !important;
+background: #HEX !important; }
+
+div#chatMessageContainer {
+border: none !important; }
+
+.s-chat-message_timestamp {
+color: #81A684 !important; }
+
+.s-chat-sidebar #fraChatChannelMenu,
+button.channelSwitcher, button.channelSwitcher.active {
+    background: #2F4036 !important;
+color: #81A684 !important;	
+border: none !important;
+border-radius: 0px !important;
+box-shadow: none !important; }
+
+.s-chat-message__pinned {
+background-color: #2E3730 !important;
+color: #81A684 !important;
+border: none !important; }
+
+.s-chat-message {
+background: #2F4036 !important;
+color: #97A68D !important;
+border-bottom: #HEX !important; }
+
+.s-chat-message:nth-child(even) {
+background: #2F4036 !important;
+border: none !important; }
+.s-chat-message:nth-child(odd) {
+background: #56735D !important;
+border: none !important; }
+
+div.emoteList.active {
+  background: #HEX !important;
+  border: 1px solid #HEX !important;
+  box-shadow: none !important;
+}
+div.emoteList.active::before {
+background: #HEX
+border-top: none !important;
+border: 1px solid #HEX !important; }
+
+.feature {
+background: #81A684 !important;
+color: #HEX !important;
+border: 3px double #HEX !important;
+border-radius: 0px !important;  }
+
+div.left {
+background: #81A684 !important;
+color: #HEX !important;
+border: none !important;
+border-radius: 0px !important; }
+
+.xsmall {
+font-size: 14px !important; }
+
+.table {
+background: #56735D;
+border: none !important;
+border-collapse: separate;
+border-radius: 0px; }
+
+
+.top, .bottom, th {
+background: #2F4036 !important;
+color: #97A68D !important;
+border: none !important;
+border-radius: px !important; }
+
+.bottom a:visited, .bottom a {
+text-decoration: none !important;}
+
+.table .left {
+background: #3C5041;
+border-radius: 0px !important; }
+
+.inner-table .left {
+background: #HEX !important;
+border-radius: 10px !important;  }
+
+.inner-table .right {
+background: #56735D !important;
+border-radius: 10px !important; 
+color: #97A68D !important; } 
+
+.right_odd {
+background: none !important; }
+
+#about > tbody > tr:nth-child(1) > td > div::after {
+    content:', The Disappointment';
+    font-size:17px;
+    
+}
+div#lion_image {
+opacity: 1.0;
+border-radius: 50%;
+overflow: hidden; }   
+table#player img {
+opacity: 1.0;
+border-radius: 60%; }
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
+	content: url('https://64.media.tumblr.com/201c6b47534cd2c7756e486cacc708d1/7b7ceafcdf7f5394-17/s540x810/0bce2ee50076fd92e402f8ddce234f9a8d4a8bac.gifv');
+	display: block;
+	margin-left: auto;
+	width: 120px;
+	height: px;}
+
+input, textarea, select, button.button,
+a.btn.btn-default.button {
+background: #56735D !important;
+border: none !important;
+border-radius: 0px !important;
+color: #97A68D !important;
+text-shadow: none !important; }
+
+.cave-grid,
+.mound-grid {
+background: #2F4036 !important;
+color: #81A684 !important;
+border: none !important;
+border-radius: 0px !important; }
+
+div.cave-grid>img {
+content: url('https://64.media.tumblr.com/178e8a7dc372f1824a3ea6399e301e7e/0668e99c91e33498-ac/s540x810/808c1ad3faaf7b89f3cfae8d6cc3b7cc7c77b1e7.jpg')!important;
+width: 240px;
+height: 120px; }
+
+a[href$="unsorted-beetles.php?id=583285"] img {
+content:url('https://64.media.tumblr.com/0d0a5be69fcaa0a936f205db35320e65/631a2aa1c29a2bc4-b0/s540x810/20d429af5fbf4afa0f9806893aaa76337b05bc88.jpg') !important;
+background-size: cover;
+width: 130px;
+height: auto; } 
+
+a[href$="mound.php?id=255387"] img {
+content:url('https://64.media.tumblr.com/0d0a5be69fcaa0a936f205db35320e65/631a2aa1c29a2bc4-b0/s540x810/20d429af5fbf4afa0f9806893aaa76337b05bc88.jpg') !important;
+background-size: cover;
+width: 130px;
+height: auto; } 
+
+a[href$="mound.php?id=256215"] img {
+content:url('https://64.media.tumblr.com/0d0a5be69fcaa0a936f205db35320e65/631a2aa1c29a2bc4-b0/s540x810/20d429af5fbf4afa0f9806893aaa76337b05bc88.jpg') !important;
+background-size: cover;
+width: 130px;
+height: auto; } 
+
+/* Butterfly - https://www.cursors-4u.com/cursor/nat117 */
+* {
+  cursor: url('https://cdn.cursors-4u.net/previews/butterfly-dc56a6b2-32.webp') 32 32, auto !important;
+}
+/* End www.Cursors-4U.com Code */
+.breadcrumb::after {
+content: "css template by katie (#106445) & jester (#187561)";
+color: #97A68D;
+position: absolute;
+right: 13%;
+z-index: 100; }
+		
+@media only screen and (max-width: 1199px) and (min-width: 992px)  {
+        .breadcrumb::after {
+            right: 20%;
+        }
+    }
+
+    @media only screen and (max-width: 991px) and (min-width: 768px)  {
+        .breadcrumb::after {
+            right: 20%;
+        }
+    }
+
+    @media only screen and (max-width: 767px) {
+        .breadcrumb::after {
+            right: 22%;
+        }
+    }
