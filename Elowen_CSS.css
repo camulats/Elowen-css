@@ -5,11 +5,6 @@ body {font-family: Manufacturing consent, normal;}
 .topbar {font-family: Manufacturing consent, normal;}
  
 .navbar {font-family: Manufacturing consent, normal;}
-
-/* BACKGROUNDS 
-The first one is for PC, the second is for mobile. You can also use an image in the second one
-via replacing #HEX with url('IMG LINK') center center fixed;
-BUT I recommend repeating patterns rather than full images. */
  
 body {
 	background: url('https://i.pinimg.com/736x/14/39/30/14393030116d9306dc5e238be0966a83.jpg') center center fixed;
@@ -19,9 +14,6 @@ body {
 	font-family: 'Manufacturing consent' , normal;
 	color: #97A68D
 }
-
-/* SCROLL BOXES */
- 
 ::-webkit-scrollbar {
 width: 7px;
 height: 7px; }
@@ -310,6 +302,7 @@ height: auto; }
   cursor: url('https://cdn.cursors-4u.net/previews/butterfly-dc56a6b2-32.webp') 32 32, auto !important;
 }
 /* End www.Cursors-4U.com Code */
+
 .breadcrumb::after {
 content: "css edited by Cam #583285";
 color: #97A68D;
